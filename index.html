@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1010">
-  <meta name="description" content="Alex Morgan is a data scientist turning complex data into clear, useful decisions.">
-  <title>Alex Morgan — Data Scientist</title>
+  <meta name="description" content="Logan Pedersen is a data scientist turning complex data into clear, useful decisions.">
+  <title>Logan Pedersen — Data Scientist</title>
   <style>
     :root{color-scheme:dark;--bg:#0b1010;--panel:#111818;--panel2:#151e1d;--line:#263230;--muted:#a1afaa;--text:#eef3ee;--lime:#c4f078;--mint:#78d9bb;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;--max:1120px}
     *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offset:4px}::selection{background:var(--lime);color:#101610}
@@ -25,17 +25,15 @@
 <body>
   <header class="topbar">
     <nav class="nav wrap" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Alex Morgan home"><span class="brand-mark">AM</span> alexmorgan<span style="color:var(--lime)">.data</span></a>
+      <a class="brand" href="#home" aria-label="Logan Pedersen home"><span class="brand-mark">LP</span> loganpedersen<span style="color:var(--lime)">.data</span></a>
       <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
       <div class="nav-right" id="navRight">
         <a class="nav-link" href="#home" aria-current="page"><i class="dot"></i>Home</a>
         <div class="projects-menu" id="projectsMenu">
           <button class="nav-link" id="projectsToggle" aria-expanded="false" aria-controls="projectDropdown"><i class="dot"></i>Projects <span class="chevron"></span></button>
           <div class="dropdown" id="projectDropdown" aria-label="Project pages">
-            <div class="drop-label">Selected work · 2024—26</div>
-            <a class="drop-item" href="#project-retail"><span>Retail demand forecasting</span><small>01 ↗</small></a>
-            <a class="drop-item" href="#project-churn"><span>Customer churn signals</span><small>02 ↗</small></a>
-            <a class="drop-item" href="#project-climate"><span>Urban heat mapping</span><small>03 ↗</small></a>
+            <div class="drop-label">Selected project</div>
+            <a class="drop-item" href="upload/Unit%206%20Project%20-%20Mapping%20the%20Wild.html"><span>Mapping the Wild</span><small>01 ↗</small></a>
           </div>
         </div>
         <a class="nav-link" href="#about"><i class="dot"></i>About</a>
@@ -44,9 +42,6 @@
   </header>
 
   <main>
-    <article class="project-detail" id="project-retail"><div class="detail-wrap"><a class="back-link" href="#projects">← Back to selected work</a><div class="eyebrow">Project 01 · Forecasting</div><h1>Retail demand forecasting</h1><p class="lead">A hierarchical forecast that helped a multi-region retailer plan inventory with more confidence and less waste.</p><div class="detail-meta"><span class="tag">Python</span><span class="tag">LightGBM</span><span class="tag">Time series</span><span class="tag">2026</span></div><div class="detail-body"><h2>The question</h2><p>How can store teams anticipate demand across thousands of products when sales history is seasonal, sparse, and shaped by promotions?</p><h2>The approach</h2><p>I built a backtested forecasting workflow combining calendar and promotion features with a global gradient-boosted model. Forecasts were reconciled across product and regional levels, with uncertainty bands surfaced for planning.</p><h2>The outcome</h2><p>The pilot improved weighted forecast accuracy by 18% over the previous baseline and gave planners a consistent way to compare risk across categories.</p></div></div></article>
-    <article class="project-detail" id="project-churn"><div class="detail-wrap"><a class="back-link" href="#projects">← Back to selected work</a><div class="eyebrow">Project 02 · Applied ML</div><h1>Customer churn signals</h1><p class="lead">A calibrated retention model designed to help customer teams focus outreach where it can make a difference.</p><div class="detail-meta"><span class="tag">Python</span><span class="tag">XGBoost</span><span class="tag">Interpretability</span><span class="tag">2025</span></div><div class="detail-body"><h2>The question</h2><p>Which customers are most likely to leave, and what useful signals can account teams act on before that happens?</p><h2>The approach</h2><p>I created a leakage-safe feature pipeline, compared interpretable baselines with boosted trees, and calibrated scores against a time-based holdout. SHAP summaries translated model behavior into clear, reviewable drivers.</p><h2>The outcome</h2><p>A targeted pilot helped the team prioritize a smaller, higher-intent outreach list and established a measurable test-and-learn loop.</p></div></div></article>
-    <article class="project-detail" id="project-climate"><div class="detail-wrap"><a class="back-link" href="#projects">← Back to selected work</a><div class="eyebrow">Project 03 · Geospatial</div><h1>Urban heat mapping</h1><p class="lead">A neighborhood-level view of heat exposure to support more equitable urban greening decisions.</p><div class="detail-meta"><span class="tag">Python</span><span class="tag">GeoPandas</span><span class="tag">Satellite data</span><span class="tag">2024</span></div><div class="detail-body"><h2>The question</h2><p>Where do high temperatures overlap with limited tree canopy and greater community vulnerability?</p><h2>The approach</h2><p>I joined land-surface temperature, tree-canopy, and census indicators at a common spatial resolution, then checked sensitivity to timing and aggregation choices. The resulting map was designed for exploration as well as presentation.</p><h2>The outcome</h2><p>The analysis gave planners a transparent starting point for comparing candidate cooling investments by both exposure and community need.</p></div></div></article>
 
     <div class="page-content">
       <section class="hero wrap" id="home">
@@ -54,7 +49,7 @@
           <div class="availability"><span class="pulse"></span> OPEN TO SELECT OPPORTUNITIES</div>
           <h1>Making data<br>make <span class="accent">sense.</span></h1>
           <div class="type-line"><span id="typedText">Data scientist</span><span class="cursor" aria-hidden="true"></span></div>
-          <p class="intro">I’m <strong>Alex Morgan</strong> — a data scientist who turns messy, complex data into clear decisions. I build thoughtful models and products that help people see what matters, act with confidence, and measure what changes.</p>
+          <p class="intro">I'm <strong>Logan Pedersen</strong> — a statistician and aspiring actuary who turns messy, complex data into clear decisions. I build thoughtful models and products that help people see what matters, act with confidence, and measure what changes.</p>
           <div class="actions"><a class="button button-primary" href="#projects">Explore my work <span class="arrow">↘</span></a><a class="button button-secondary" href="#contact">Get in touch <span class="arrow">↗</span></a></div>
         </div>
         <div class="visual" aria-label="Illustration of a rising data trend">
@@ -74,22 +69,20 @@
       <section class="section" id="projects"><div class="wrap">
         <div class="section-head"><div><div class="eyebrow">01 / Selected work</div><h2>Projects with purpose.</h2></div><p class="section-note">A few examples of turning real-world questions into useful, measurable outcomes.</p></div>
         <div class="projects-grid">
-          <a class="project-card" href="#project-retail"><div class="card-top"><span class="project-index">PROJECT / 01</span><span class="card-symbol">↗</span></div><h3>Retail demand forecasting</h3><p>Reducing inventory uncertainty with a practical, hierarchical forecasting system.</p><div class="tags"><span class="tag">Forecasting</span><span class="tag">LightGBM</span><span class="tag">Python</span></div><div class="card-link"><span>View project page</span><span>↗</span></div></a>
-          <a class="project-card" href="#project-churn"><div class="card-top"><span class="project-index">PROJECT / 02</span><span class="card-symbol">◎</span></div><h3>Customer churn signals</h3><p>Making retention outreach more focused with interpretable risk signals.</p><div class="tags"><span class="tag">Classification</span><span class="tag">XGBoost</span><span class="tag">SHAP</span></div><div class="card-link"><span>View project page</span><span>↗</span></div></a>
-          <a class="project-card" href="#project-climate"><div class="card-top"><span class="project-index">PROJECT / 03</span><span class="card-symbol">⌁</span></div><h3>Urban heat mapping</h3><p>Finding where heat exposure and limited tree cover intersect.</p><div class="tags"><span class="tag">Geospatial</span><span class="tag">GeoPandas</span><span class="tag">Public good</span></div><div class="card-link"><span>View project page</span><span>↗</span></div></a>
+          <a class="project-card" href="upload/Unit%206%20Project%20-%20Mapping%20the%20Wild.html"><div class="card-top"><span class="project-index">PROJECT / 01</span><span class="card-symbol">⌁</span></div><h3>Mapping the Wild</h3><p>A national parks case study on trail appeal, waterfalls, and scenic views.</p><div class="tags"><span class="tag">R</span><span class="tag">ANCOVA</span><span class="tag">National parks</span></div><div class="card-link"><span>View project page</span><span>↗</span></div></a>
         </div>
       </div></section>
 
       <section class="section" id="about"><div class="wrap about-grid">
         <div class="about-title"><div class="eyebrow">02 / A little about me</div><h2>Curious by<br>default.</h2></div>
-        <div class="about-copy"><p>I work at the intersection of <strong>statistics, software, and human judgment.</strong> My favorite projects start with a fuzzy question, bring the right people and data together, and end with something someone can actually use.</p><p>My process is grounded in clear assumptions and careful validation. I care about models that are not only accurate, but understandable, maintainable, and honest about their limits.</p><p>Outside the notebook, you’ll find me reading, walking new neighborhoods, or making a very over-engineered cup of coffee.</p>
-          <div class="toolkit"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Experiment design</span><span class="tag">Machine learning</span><span class="tag">Data storytelling</span><span class="tag">Geospatial</span></div>
+        <div class="about-copy"><p>I work at the intersection of <strong>statistics, coding, and analysis.</strong> My favorite projects start with an interesting question and end with something someone can actually use.</p><p>My process is grounded in clear assumptions and careful validation. I care about models that are not only accurate, but understandable, maintainable, and honest about their limits.</p><p>Outside of statistics, you’ll find me reading, writing, or over-analyzing the most recent movie or tv show.</p>
+          <div class="toolkit"><span class="tag">Python</span><span class="tag">R</span><span class="tag">Experimental Design</span><span class="tag">Financial Mathematics</span><span class="tag">Data Storytelling</span></div>
           <div class="principles"><div class="principle"><small>01 — START</small>Ask a better question.</div><div class="principle"><small>02 — BUILD</small>Make the useful thing.</div><div class="principle"><small>03 — CHECK</small>Test what could be wrong.</div><div class="principle"><small>04 — SHARE</small>Make the result clear.</div></div>
         </div>
       </div></section>
       <footer class="contact" id="contact"><div class="wrap">
-        <div class="contact-panel"><div><div class="eyebrow">03 / Contact</div><h2>Have a good question?</h2><p>I’d love to hear what you’re working on. Let’s make something useful.</p></div><div class="socials"><a class="social" href="https://www.linkedin.com/in/your-name/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14ZM8.34 10H5.67v8h2.67v-8ZM7 6.12a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1ZM18.33 13.42c0-2.42-1.29-3.55-3.01-3.55a2.6 2.6 0 0 0-2.34 1.29V10h-2.67v8h2.67v-4.2c0-1.1.21-2.17 1.57-2.17s1.37 1.26 1.37 2.24V18h2.67l-.26-4.58Z"/></svg>LinkedIn <span>↗</span></a><a class="social" href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.76 2.2 3.18 1.57.1-.72.39-1.21.7-1.49-2.47-.28-5.06-1.24-5.06-5.51 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.71.78 1.15 1.78 1.15 3 0 4.28-2.6 5.23-5.08 5.5.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>GitHub <span>↗</span></a></div></div>
-        <div class="footer-bottom"><span>© 2026 Alex Morgan</span><span>Built with curiosity & good questions.</span></div>
+        <div class="contact-panel"><div><div class="eyebrow">03 / Contact</div><h2>Have a good question?</h2><p>I’d love to hear what you’re working on. Let’s make something useful.</p></div><div class="socials"><a class="social" href="https://www.linkedin.com/in/logan-pedersen-472b732b2/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14ZM8.34 10H5.67v8h2.67v-8ZM7 6.12a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1ZM18.33 13.42c0-2.42-1.29-3.55-3.01-3.55a2.6 2.6 0 0 0-2.34 1.29V10h-2.67v8h2.67v-4.2c0-1.1.21-2.17 1.57-2.17s1.37 1.26 1.37 2.24V18h2.67l-.26-4.58Z"/></svg>LinkedIn <span>↗</span></a><a class="social" href="https://github.com/loganpedersen05" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.76 2.2 3.18 1.57.1-.72.39-1.21.7-1.49-2.47-.28-5.06-1.24-5.06-5.51 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.71.78 1.15 1.78 1.15 3 0 4.28-2.6 5.23-5.08 5.5.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>GitHub <span>↗</span></a></div></div>
+        <div class="footer-bottom"><span>© 2026 Logan Pedersen</span><span>Built with curiosity & good questions.</span></div>
       </div></footer>
     </div>
   </main>
